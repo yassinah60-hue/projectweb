@@ -1,0 +1,116 @@
+/* Extra large screens (1600px and up) */
+@media only screen and (min-width: 1600px) {
+    .section2, .section3, .section4, .footer {
+        padding-left: 200px;
+        padding-right: 200px;
+    }
+    .page-top {
+        padding-left: 200px;
+        padding-right: 200px;
+    }
+}
+
+/* Large devices (laptops, 1200px and down) */
+@media only screen and (max-width: 1200px) {
+    .section2, .section3 {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    .section4, .footer {
+        padding: 50px;
+    }
+    .page-top {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+/* Medium devices (landscape tablets, 992px and down) */
+@media only screen and (max-width: 992px) {
+    .description-cont {
+        padding-right: 20px;
+    }
+    .card {
+        width: 48%;
+    }
+    .cardsection4 {
+        flex-wrap: wrap;
+    }
+    .cards4 {
+        width: 47%;
+    }
+    .grid .cards4 {
+        width: 100%;
+    }
+    .rating {
+        width: 40%;
+        padding: 20px;
+    }
+    .footertop {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .brand {
+        width: 100%;
+    }
+}
+
+/* Small devices (portrait tablets, 768px and down) */
+@media only screen and (max-width: 768px) {
+    .nav {
+        padding: 5px;
+    }
+    .hero-section {
+        flex-wrap: wrap;
+    }
+    .head-product, .product-desc {
+        width: 100%;
+    }
+    .explore {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .reviews {
+        flex-wrap: wrap;
+    }
+    .customers {
+        width: 100%;
+    }
+    .rating {
+        width: 100%;
+        position: static;
+    }
+    .footertop {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .page-top {
+        padding: 150px 25px 40px;
+    }
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    .list ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero-section {
+        padding-top: 140px;
+    }
+    .description-cont {
+        padding: 15px;
+    }
+    .titles {
+        flex-wrap: wrap;
+    }
+    .section2, .section3 {
+        padding: 30px;
+    }
+    .section4, .footer {
+        padding: 30px;
+    }
+    .card, .cards4 {
+        width: 100%;
+    }
+}
